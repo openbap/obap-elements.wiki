@@ -134,3 +134,12 @@ The table should follow the Material Design Guidelines and be consistent with `o
 ### What about obap-data-list?
 
 It's functionally complete, and works, but doesn't have any bespoke child elements for cells, etc. It might we worth rewriting or updating it to use a similar approach to the complex table first as a proof of concept, maybe. Some shared functionality and styling will probably fall out as well.
+
+### POC
+
+There's a couple of things the need working out:
+
+* Detail and grouped rows (the solution is probably the same, but implementation will differ for fixed columns).
+* Column resizing.
+* Column reordering (drag & drop).
+* It would be nice to have fixed columns and the header elevated.
