@@ -137,9 +137,9 @@ It's functionally complete, and works, but doesn't have any bespoke child elemen
 
 ### POC
 
-There's a couple of things the need working out:
+There's a couple of things that need working out:
 
-* Detail and grouped rows (the solution is probably the same, but implementation will differ for fixed columns).
+* Detail and grouped rows (the solution is probably the same, but the implementation will differ for fixed columns).
 * Column resizing.
 * Column reordering (drag & drop).
 * Stacked headers.
