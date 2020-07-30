@@ -48,6 +48,7 @@ data-table
                 - fixed-body-cell 
             - right-fixed-actions
                 - fixed-body-action-cell
+            - row-detail
         - footer-row
             - left-fixed-actions
                 - fixed-footer-action-cell
