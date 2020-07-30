@@ -107,7 +107,11 @@ The difference between fixed and scrollable cells is just the background color, 
 
 #### Grouping
 
-Still need to figure this out.
+Still need to figure this out, but will probably involve:
+
+* Drag a column to/from the group area.
+* Grouped rows are displayed as a master row with column:value that expands to show the grouped rows.
+* A grouped column isn't displayed in the grid.
 
 #### Paging
 
