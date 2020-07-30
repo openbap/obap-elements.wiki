@@ -66,7 +66,9 @@ data-table
         - pager
 ```
 
-The various parts of the table will be managed by `obap-data-table-layout`, which handles the various fixed and scrolling parts of the table. This reduces the problem to the following:
+The various parts of the table will be managed by `obap-data-table-layout`, which handles the various fixed and scrolling parts of the table. 
+
+This reduces the problem to the following:
 
 #### Cells
 
