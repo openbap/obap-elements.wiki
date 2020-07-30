@@ -17,7 +17,7 @@ This is a high level design for the `obap-data-table` element, which is a "compl
 * Flexible cell visualizations (embedded elements).
 * Auto, fixed and resizable columns.
 * Column reordering (by dragging).
-* None, single and multiple rows.
+* Row selection: None, single and multiple rows.
 * Inline cell editing.
 * User configuration (column visibility, layout persistence).
 * Exporting.
