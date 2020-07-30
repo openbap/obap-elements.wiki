@@ -78,7 +78,7 @@ The grid row cells can be divided up as follows:
 
 ```
 header-cells
-    - action (select, etc.)
+    - action (select/check, menu, etc.)
     - normal
         - sortable & not sortable
         - left, right & center aligned (for different data types).
@@ -91,7 +91,7 @@ body-cells
         - number
         - datetime
         - boolean
-        - action
+        - action (select/check, menu, icon, text, etc.)
         - enum/icon
         - custom template
 footer-cells
