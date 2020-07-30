@@ -143,3 +143,4 @@ There's a couple of things the need working out:
 * Column resizing.
 * Column reordering (drag & drop).
 * It would be nice to have fixed columns and the header elevated.
+* Virtualization of rows (or handling a lot of data, at least).
