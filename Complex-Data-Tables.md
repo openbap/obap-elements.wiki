@@ -15,11 +15,13 @@ This is a high level design for the `obap-data-table` element, which is a "compl
 * Large datasets (horizontal and vertical).
 * Flexible cell visualizations (embedded elements).
 * Auto, fixed and resizable columns.
-* Column reordering.
+* Column reordering (by dragging).
 * User configuration (column visibility, layout persistence).
 * Exporting.
 
 ### Table Structure
+
+This is a high level breakdown of the functional parts of the table.
 
 ```
 data-table
@@ -63,5 +65,53 @@ data-table
     - footer
         - pager
 ```
+
+The various parts of the table will be managed by `obap-data-table-layout`, which handles the various fixed and scrolling parts of the table. This reduces the problem to the following:
+
+#### Cells
+
+The grid row cells can be divided up as follows:
+
+```
+header-cells
+    - action (select, etc.)
+    - normal
+        - sortable & not sortable
+        - left, right & center aligned (for different data types).
+        - optional icon.
+body-cells
+    - fixed and scrollable (these will be visually different - probably just background color).
+    - editable and not editable
+    - cell type
+        - text
+        - number
+        - datetime
+        - boolean
+        - action
+        - enum/icon
+        - custom template
+footer-cells
+    - fixed and scrollable (these will be visually different - probably just background color).
+    - standard aggregations (sum, average, etc).
+    - custom aggregation
+```
+
+The difference between fixed and scrollable cells is just the background color, so it probably isn't worth distinguishing them this way - rather let the owner set the visual aspects.
+
+#### Grouping
+
+Still need to figure this out.
+
+#### Paging
+
+Use `obap-data-pager`.
+
+#### Other Considerations
+
+The following also need to be figured out:
+
+* How to resize columns.
+* How to display grouped data.
+* How to display detail rows.
 
 TODO
