@@ -142,5 +142,6 @@ There's a couple of things the need working out:
 * Detail and grouped rows (the solution is probably the same, but implementation will differ for fixed columns).
 * Column resizing.
 * Column reordering (drag & drop).
+* Stacked headers.
 * It would be nice to have fixed columns and the header elevated.
 * Virtualization of rows (or handling a lot of data, at least).
