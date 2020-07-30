@@ -96,7 +96,10 @@ footer-cells
     - custom aggregation
 ```
 
-The difference between fixed and scrollable cells is just the background color, so it probably isn't worth distinguishing them this way - rather let the owner set the visual aspects.
+The difference between fixed and scrollable cells is just the background color, so it probably isn't worth distinguishing them this way - rather let the owner set the visual aspects. It makes sense that individual cells are separate custom elements, the decision being:
+
+* Should there be a single cell element.
+* Should there be different elements for the different data/cell types.
 
 #### Grouping
 
