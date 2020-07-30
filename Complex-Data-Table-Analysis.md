@@ -121,4 +121,10 @@ The following also need to be figured out:
 * How to display grouped data.
 * How to display detail rows.
 
-TODO
+### Look and Feel
+
+The table should follow the Material Design Guidelines and be consistent with `obap-data-list`.
+
+### What about obap-data-list?
+
+It's functionally complete, and works, but doesn't have any bespoke child elements for cells, etc. It might we worth rewriting or updating it to use a similar approach to the complex table first as a proof of concept, maybe.
