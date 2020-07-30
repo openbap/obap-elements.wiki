@@ -3,6 +3,7 @@ This is a high level design for the `obap-data-table` element, which is a "compl
 ### Table Features
 
 * Fixed header.
+* Stacked headers.
 * Fixed columns.
 * Fixed footer.
 * Sorting.
