@@ -143,5 +143,5 @@ There's a couple of things the need working out:
 * Column resizing.
 * Column reordering (drag & drop).
 * Stacked headers.
-* It would be nice to have fixed columns and the header elevated.
+* It would be nice to have fixed columns and the header elevated (this could be a feature of `obap-data-table-layout`).
 * Virtualization of rows (or handling a lot of data, at least).
