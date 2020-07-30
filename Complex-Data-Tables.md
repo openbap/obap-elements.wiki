@@ -1,4 +1,6 @@
-This is a high level design for the `obap-data-table` element, which is a "complex" data table. It's difficult to define exactly what a complex data table is, but it should support the following features at a minimum.
+This is a high level design for the `obap-data-table` element, which is a "complex" data table. It's difficult to define exactly what a complex data table is, but it should support the following features at a minimum:
+
+### Table Features
 
 * Fixed header.
 * Fixed columns.
@@ -16,6 +18,8 @@ This is a high level design for the `obap-data-table` element, which is a "compl
 * Column reordering.
 * User configuration (column visibility, layout persistence).
 * Exporting.
+
+### Table Structure
 
 ```
 data-table
