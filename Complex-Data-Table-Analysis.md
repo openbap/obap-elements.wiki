@@ -3,6 +3,7 @@ This is a high level design for the `obap-data-table` element, which is a "compl
 ### Table Features
 
 * Fixed header.
+* Stacked headers.
 * Fixed columns.
 * Fixed footer.
 * Sorting.
@@ -16,6 +17,8 @@ This is a high level design for the `obap-data-table` element, which is a "compl
 * Flexible cell visualizations (embedded elements).
 * Auto, fixed and resizable columns.
 * Column reordering (by dragging).
+* Row selection: None, single and multiple rows.
+* Inline cell editing.
 * User configuration (column visibility, layout persistence).
 * Exporting.
 
@@ -78,7 +81,7 @@ The grid row cells can be divided up as follows:
 
 ```
 header-cells
-    - action (select, etc.)
+    - action (select/check, menu, etc.)
     - normal
         - sortable & not sortable
         - left, right & center aligned (for different data types).
@@ -91,7 +94,7 @@ body-cells
         - number
         - datetime
         - boolean
-        - action
+        - action (select/check, menu, icon, text, etc.)
         - enum/icon
         - custom template
 footer-cells
@@ -107,7 +110,12 @@ The difference between fixed and scrollable cells is just the background color, 
 
 #### Grouping
 
-Still need to figure this out.
+Still need to figure this out, but will probably involve:
+
+* Drag a column to/from the group area.
+* Grouped rows are displayed as a master row with column:value that expands to show the grouped rows.
+* Grouped rows nest.
+* A grouped column isn't displayed in the grid.
 
 #### Paging
 
@@ -121,4 +129,21 @@ The following also need to be figured out:
 * How to display grouped data.
 * How to display detail rows.
 
-TODO
+### Look and Feel
+
+The table should follow the Material Design Guidelines and be consistent with `obap-data-list`.
+
+### What about obap-data-list?
+
+It's functionally complete, and works, but doesn't have any bespoke child elements for cells, etc. It might we worth rewriting or updating it to use a similar approach to the complex table first as a proof of concept, maybe. Some shared functionality and styling will probably fall out as well.
+
+### POC
+
+There's a couple of things that need working out:
+
+* Detail and grouped rows (the solution is probably the same, but the implementation will differ for fixed columns).
+* Column resizing.
+* Column reordering (drag & drop).
+* Stacked headers.
+* It would be nice to have fixed columns and the header elevated (this could be a feature of `obap-data-table-layout`).
+* Virtualization of rows (or handling a lot of data, at least).
